@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Conjuguer</string>
+    <string name="nav_conjugate">Conjugate</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_library">Library</string>
+    <string name="search_hint">Enter a French verb (e.g. parler, être, se lever)…</string>
+    <string name="search_clear_cd">Clear verb input</string>
+    <string name="random_verb_cd">Random French verb</string>
+    <string name="bookmark_cd">Toggle saved verb</string>
+    <string name="speak_cd">Listen to French pronunciation</string>
+    <string name="speak_all_label">Listen all</string>
+    <string name="negation_label">Ne … pas</string>
+    <string name="highlight_endings_label">Endings</string>
+    <string name="slow_speech_label">Slow audio</string>
+    <string name="reflexive_label">Reflexive</string>
+    <string name="empty_conjugate_title">Insert any French verb</string>
+    <string name="empty_conjugate_subtitle">Type an infinitive like parler, finir, vendre, être, or an English cue like “speak”.</string>
+    <string name="practice_title">Study &amp; Practice</string>
+    <string name="library_title">Verb Library</string>
+    <string name="study_banner_cd">French study desk illustration</string>
+</resources>

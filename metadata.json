@@ -1,0 +1,6 @@
+{
+  "name": "Conjuguer",
+  "description": "French verb conjugator and learner companion with instant tense tables, negation, ending highlights, pronunciation audio, and practice drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
